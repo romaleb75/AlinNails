@@ -67,3 +67,20 @@
   font-size: 16px;
   color: black;
 }
+@media (max-width: 500px) {
+  .intro {
+    right: 5%;
+  }
+
+  .intro h1 {
+    font-size: 34px;
+  }
+
+  .intro h4 {
+    font-size: 11px;
+  }
+
+  .intro h3 {
+    font-size: 12px;
+  }
+}
