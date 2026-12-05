@@ -1,0 +1,121 @@
+const services = [
+  // WAXING 6
+  {
+    id: 1,
+    name: 'Face (3-in-1)',
+    category: 'Waxing',
+    price: 100,
+    duration: '30 min',
+    image: 'waxing-face.jpeg',
+  },
+  {
+    id: 2,
+    name: 'Full Arms',
+    category: 'Waxing',
+    price: 170,
+    duration: '30 min',
+    image: 'waxing-full-arms.jpeg',
+  },
+  {
+    id: 3,
+    name: 'Arms (Up to Elbow)',
+    category: 'Waxing',
+    price: 120,
+    duration: '20 min',
+    image: 'waxing-arms-elbow.jpeg',
+  },
+  {
+    id: 4,
+    name: 'Full Legs',
+    category: 'Waxing',
+    price: 200,
+    duration: '50 min',
+    image: 'waxing-full-legs.jpeg',
+  },
+  {
+    id: 5,
+    name: 'Legs (Up to Knees)',
+    category: 'Waxing',
+    price: 150,
+    duration: '30 min',
+    image: 'waxing-legs-knees.jpeg',
+  },
+  {
+    id: 6,
+    name: 'Underarms',
+    category: 'Waxing',
+    price: 100,
+    duration: '30 min',
+    image: 'waxing-underarms.jpeg',
+  },
+
+  // NAILS 6
+  {
+    id: 7,
+    name: 'Nail Leveling / Strengthening',
+    category: 'Nails',
+    price: 180,
+    duration: '2 hours',
+    image: 'nails-strengthening.jpeg',
+  },
+  {
+    id: 8,
+    name: 'Nail Extensions',
+    category: 'Nails',
+    price: 280,
+    duration: '2.5 hours',
+    image: 'nails-extensions.jpeg',
+  },
+  {
+    id: 9,
+    name: 'Nail Refill / Correction',
+    category: 'Nails',
+    price: 250,
+    duration: '2 hours',
+    image: 'nails-correction.jpeg',
+  },
+  {
+    id: 10,
+    name: 'Nail Design (Per Finger)',
+    category: 'Nails',
+    price: 'Up to 10',
+    duration: 'Depends on design',
+    image: 'nails-design.jpeg',
+  },
+  {
+    id: 11,
+    name: 'French Manicure',
+    category: 'Nails',
+    price: 50,
+    duration: '20 min',
+    image: 'nails-french.jpeg',
+  },
+  {
+    id: 12,
+    name: 'Removal (Without Polish)',
+    category: 'Nails',
+    price: 30,
+    duration: '10 min',
+    image: 'nails-removal.jpeg',
+  },
+
+  // EYELASHES 2
+  {
+    id: 13,
+    name: 'Eyelash Lamination',
+    category: 'Eyelashes',
+    price: 200,
+    duration: '1.5 hours',
+    image: 'eyelashes-lamination.jpeg',
+  },
+  {
+    id: 14,
+    name: 'Eyelash Extensions (1D)',
+    category: 'Eyelashes',
+    price: 300,
+    duration: '2 hours',
+    image: 'eyelashes-extensions.jpeg',
+  },
+];
+
+export default services;

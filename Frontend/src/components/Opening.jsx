@@ -13,7 +13,7 @@ function Opening() {
       </div>
       <div className="intro">
         <h4>
-          PROFESSIONAL <br /> NAIL CARE
+          PROFESSIONAL <br /> BEAUTY CARE
         </h4>
         <div className="heart-divider">
           <span></span>
@@ -21,7 +21,7 @@ function Opening() {
           <span></span>
         </div>
         <h1>
-          Manicure <br /> & Eyelashes
+          Manicure <br /> & Beauty
         </h1>
         <h3>
           Beautiful, long-lasting <br /> nails with a personal touch

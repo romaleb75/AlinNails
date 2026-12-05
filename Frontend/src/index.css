@@ -1,6 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
-body {
-  background-color: #bdf7eb;
+html {
   margin: 0;
+  padding: 0;
+  background-color: rgb(143, 241, 228);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(143, 241, 228);
+}
+#heading {
+  background-color: #bdf7eb;
+  min-height: 100vh;
 }

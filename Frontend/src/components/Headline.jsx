@@ -4,9 +4,6 @@ import { Menu, UserRound, MessageCircle } from 'lucide-react';
 function Headline() {
   return (
     <div className="headline">
-      <button className="menu-btn">
-        <Menu size={32} color="black" strokeWidth={2.5} />
-      </button>
       <img
         className="logo"
         src="/images/laska_logo.jpeg"
@@ -18,11 +15,13 @@ function Headline() {
           {' '}
           <UserRound size={32} color="black" strokeWidth={2} />
         </button>
-        <button className="whatsapp-btn">
-          {' '}
-          <MessageCircle size={32} color="black" strokeWidth={2} />
+        <button className="menu-btn">
+          <Menu size={32} color="black" strokeWidth={2.5} />
         </button>
       </div>
+      <button className="message-btn">
+        <MessageCircle size={32} color="white" strokeWidth={2.5} />
+      </button>
     </div>
   );
 }
