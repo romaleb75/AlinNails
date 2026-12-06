@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&display=swap');
+
+.review-container {
+  margin-top: -10px;
+}
+
+.review-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.review-heading span {
+  width: 80px;
+  height: 1px;
+  background-color: rgb(15, 14, 17);
+}
+
+.review-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(83, 80, 90);
+}
+.review-card {
+  font-family: 'Bodoni Moda', serif;
+  background-color: #c2fcf4;
+  border: 1px solid #c2fcf4;
+  border-radius: 25px;
+  padding: 20px;
+  margin-top: -20px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 85%;
+  color: #858585;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.review-header {
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.review-header h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.review-header span {
+  font-size: 20px;
+}
+
+.review-card p {
+  margin: 0;
+  line-height: 1.6;
+}

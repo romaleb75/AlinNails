@@ -2,6 +2,8 @@ import Headline from './components/Headline';
 import Opening from './components/Opening';
 import Benifits from './components/Benifits';
 import Services from './components/Services';
+import Gallery from './components/Gallery';
+import Review from './components/Review';
 
 function App() {
   return (
@@ -10,6 +12,8 @@ function App() {
       <Opening />
       <Benifits />
       <Services />
+      <Gallery />
+      <Review />
     </main>
   );
 }

@@ -1,5 +1,5 @@
 .headline {
-  background-color: rgb(143, 241, 228);
+  background-color: #c2fcf4;
   display: flex;
   position: relative;
   width: 100%;
@@ -12,22 +12,29 @@
   margin-top: 0;
 }
 .right-btns {
-  background-color: rgb(143, 241, 228);
+  background-color: #c2fcf4;
   display: flex;
   margin-left: auto;
   margin-right: 5px;
   position: relative;
   z-index: 2;
 }
+.right-btns button {
+  background-color: transparent;
+  color: #858585;
+}
+.right-btns svg {
+  stroke: #595858;
+}
 .logo {
-  height: 80px;
+  height: 65px;
   width: auto;
   max-width: 45%;
   object-fit: contain;
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  border-radius: 35%;
+  border-radius: 25%;
   z-index: 1;
 }
 @media (max-width: 375px) {

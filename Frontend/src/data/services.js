@@ -42,11 +42,11 @@ const services = [
   },
   {
     id: 6,
-    name: 'Underarms',
+    name: 'Armpits',
     category: 'Waxing',
     price: 100,
     duration: '30 min',
-    image: 'waxing-underarms.jpeg',
+    image: 'waxing-armpits.jpeg',
   },
 
   // NAILS 6

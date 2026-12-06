@@ -9,9 +9,9 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: rgb(143, 241, 228);
+  background-color: #c2fcf4;
 }
 #heading {
-  background-color: #bdf7eb;
+  background-color: #dafdf8;
   min-height: 100vh;
 }
